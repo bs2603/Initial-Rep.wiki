@@ -1,1 +1,1 @@
-hi
+This is the first page, Home page.
